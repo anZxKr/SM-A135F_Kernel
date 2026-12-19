@@ -59,9 +59,9 @@ jobs:
       - name: Prepare Artifacts
         run: |
           mkdir -p artifacts
-          cp arch/arm64/boot/Image artifacts/
+          cp arch/arm64/boot/Image drivers/gpu/drm/vgem/vgem.ko artifacts/
 
       - uses: actions/upload-artifact@v4
         with:
-          name: Kernel Image
+          name: Kernel Image & Modules
           path: artifacts/
